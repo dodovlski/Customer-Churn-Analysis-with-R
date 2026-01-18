@@ -1,8 +1,5 @@
 # Customer Churn Analysis - Final Project Report
 
-**Course:** CENG4515 - Data Science and Analytics  
-**Semester:** 2025-2026 Fall  
-**Instructor:** Assist. Prof. Dr. Zeynep Filiz EREN
 
 ---
 
@@ -22,11 +19,11 @@ The dataset provides a multidimensional view of each customer, including:
 
 ## Authors
 
-| Name | Student ID |
-|------|------------|
-| Dogukan Taha Tiras | 210709004 |
-| Yusuf Koksal | 210709043 |
-| Seyfullah Korkmaz | 210709076 |
+| Name |
+|------|
+| Dogukan Taha Tiras |
+| Yusuf Koksal |
+| Seyfullah Korkmaz |
 
 ---
 
